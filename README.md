@@ -21,7 +21,7 @@ By comparing different classification algorithms, the project aims to identify m
 **Source:** UCI Mushroom Dataset / Mushroom Dataset Repository
 
 **Original Dataset Source:**  
-https://mushroom.mathematik.uni-marburg.de/files/
+https://archive.ics.uci.edu/dataset/848/secondary+mushroom+dataset
 
 The dataset contains 61,069 hypothetical mushroom observations belonging to 173 species, with 21 columns, including:
 
